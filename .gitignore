@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+
+# Training artefacts (large checkpoints - keep the repo light; the final
+# checkpoint is published to the Hugging Face Hub instead)
+checkpoints/
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Demo
+.gradio/
+
+# OS / editor
+.DS_Store
+
+# Virtual environments
+quest/
+venv/
+env/
+
+# Safety net for stray model weights (in case anything escapes checkpoints/)
+*.pt
+*.bin
+*.safetensors
+
+# Secrets
+.env
+
+# Packaging
+*.egg-info/
+build/
+dist/

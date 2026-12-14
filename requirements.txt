@@ -1,0 +1,12 @@
+# QuestForge runtime + dev dependencies.
+# The data pipeline (synthesiser, validator, metrics, tests) needs nothing
+# beyond the standard library; torch/transformers/gradio are only needed
+# for training (Colab), generation and the demo app.
+torch>=2.1
+transformers>=4.41  # train.py uses eval_strategy (renamed from evaluation_strategy in 4.41)
+accelerate>=0.30
+numpy>=1.24
+gradio>=4.0
+
+# dev
+pytest>=8.0

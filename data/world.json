@@ -1,0 +1,376 @@
+{
+  "name": "Emberfall Vale",
+  "description": "A river valley ringed by volcanoes and marshland, where five factions compete for relics, ore and secrets.",
+  "locations": [
+    {
+      "id": "riverwood",
+      "name": "Riverwood",
+      "type": "village",
+      "region": "Greenreach",
+      "description": "A farming village on the blight-slow River Ash."
+    },
+    {
+      "id": "ashforge",
+      "name": "Ashforge",
+      "type": "mining town",
+      "region": "Ashdown Hills",
+      "description": "A soot-stained town built around the Ironvein mines."
+    },
+    {
+      "id": "mirkwood_marsh",
+      "name": "Mirkwood Marsh",
+      "type": "swamp",
+      "region": "Greenreach",
+      "description": "A shifting wetland of sunken paths and cold lights."
+    },
+    {
+      "id": "highmoor_monastery",
+      "name": "Highmoor Monastery",
+      "type": "ruin",
+      "region": "The Highmoors",
+      "description": "A cliffside monastery where the Order keeps its last flame."
+    },
+    {
+      "id": "emberpeak",
+      "name": "Emberpeak",
+      "type": "volcano slope",
+      "region": "Ashdown Hills",
+      "description": "Cinder fields above the old caldera, rich in ember shards."
+    },
+    {
+      "id": "saltmere",
+      "name": "Saltmere",
+      "type": "harbour town",
+      "region": "The Salt Coast",
+      "description": "A harbour town where honest trade and smuggling share the same docks."
+    },
+    {
+      "id": "moonbridge",
+      "name": "Moonbridge",
+      "type": "market crossing",
+      "region": "Greenreach",
+      "description": "A toll bridge and market square spanning the River Ash."
+    },
+    {
+      "id": "thornfield",
+      "name": "Thornfield",
+      "type": "farming hamlet",
+      "region": "Greenreach",
+      "description": "A scattered hamlet of hedge-lined fields and nervous dogs."
+    },
+    {
+      "id": "cinderhold",
+      "name": "Cinderhold",
+      "type": "fortress",
+      "region": "Ashdown Hills",
+      "description": "The guild's working fortress, half forge and half garrison."
+    },
+    {
+      "id": "frostvale",
+      "name": "Frostvale",
+      "type": "mountain village",
+      "region": "The Highmoors",
+      "description": "The last village before the high passes, lit by waystones."
+    },
+    {
+      "id": "wreckmill",
+      "name": "Wreckmill",
+      "type": "abandoned tide mill",
+      "region": "The Salt Coast",
+      "description": "A derelict mill the Undertow uses to break up wrecked hulls."
+    },
+    {
+      "id": "gullskerry",
+      "name": "Gullskerry",
+      "type": "fishing islet",
+      "region": "The Salt Coast",
+      "description": "A low islet of net sheds and hard bargains, an hour's pull from shore."
+    },
+    {
+      "id": "thornwild_deep",
+      "name": "Thornwild Deep",
+      "type": "ancient forest",
+      "region": "The Thornwild",
+      "description": "Old forest where the trees remember names no one speaks."
+    }
+  ],
+  "npcs": [
+    {
+      "id": "mara_thistledown",
+      "name": "Mara Thistledown",
+      "role": "herbalist",
+      "location_id": "riverwood",
+      "faction_id": null,
+      "motivation": "Cure the river blight before it reaches the crops."
+    },
+    {
+      "id": "dorn_blackvein",
+      "name": "Dorn Blackvein",
+      "role": "mine foreman",
+      "location_id": "ashforge",
+      "faction_id": "ironvein_guild",
+      "motivation": "Reopen the deep shaft the miners refuse to enter."
+    },
+    {
+      "id": "sister_elenya",
+      "name": "Sister Elenya",
+      "role": "librarian",
+      "location_id": "highmoor_monastery",
+      "faction_id": "order_last_ember",
+      "motivation": "Recover the lost censer before the flame dies."
+    },
+    {
+      "id": "captain_rosalind_vane",
+      "name": "Captain Rosalind Vane",
+      "role": "harbormaster",
+      "location_id": "saltmere",
+      "faction_id": null,
+      "motivation": "Break the smuggling ring operating from her docks."
+    },
+    {
+      "id": "old_fenwick",
+      "name": "Old Fenwick",
+      "role": "ferryman",
+      "location_id": "mirkwood_marsh",
+      "faction_id": null,
+      "motivation": "Chart the marsh paths before they shift again."
+    },
+    {
+      "id": "garrick_thorne",
+      "name": "Garrick Thorne",
+      "role": "market master",
+      "location_id": "moonbridge",
+      "faction_id": null,
+      "motivation": "Keep the bridge tolls honest and the market open."
+    },
+    {
+      "id": "wren_ashdown",
+      "name": "Wren Ashdown",
+      "role": "farmwife",
+      "location_id": "thornfield",
+      "faction_id": null,
+      "motivation": "Save the harvest from what prowls the fields at night."
+    },
+    {
+      "id": "brother_callum",
+      "name": "Brother Callum",
+      "role": "way-warden",
+      "location_id": "frostvale",
+      "faction_id": "order_last_ember",
+      "motivation": "Relight the waystones before winter closes the passes."
+    },
+    {
+      "id": "magda_coalwhisker",
+      "name": "Magda Coalwhisker",
+      "role": "artificer",
+      "location_id": "cinderhold",
+      "faction_id": "ironvein_guild",
+      "motivation": "Finish the ember engine before the guild loses patience."
+    },
+    {
+      "id": "isolde_fairwind",
+      "name": "Isolde Fairwind",
+      "role": "wreck-captain",
+      "location_id": "gullskerry",
+      "faction_id": null,
+      "motivation": "Chart the reefs and raise the cargo the sea owes her."
+    }
+  ],
+  "items": [
+    {
+      "id": "frostroot",
+      "name": "Frostroot",
+      "type": "herb",
+      "location_id": "mirkwood_marsh",
+      "description": "A pale root that grows only where the marsh freezes."
+    },
+    {
+      "id": "bog_lotus",
+      "name": "Bog Lotus",
+      "type": "herb",
+      "location_id": "mirkwood_marsh",
+      "description": "A closed flower that blooms once a year, at night."
+    },
+    {
+      "id": "miners_ledger",
+      "name": "Miners' Ledger",
+      "type": "document",
+      "location_id": "ashforge",
+      "description": "The Ironvein Guild's true record of the deep shaft."
+    },
+    {
+      "id": "sunken_amulet",
+      "name": "Sunken Amulet",
+      "type": "relic",
+      "location_id": "saltmere",
+      "description": "A salt-eaten amulet dredged from the harbour."
+    },
+    {
+      "id": "blessed_censer",
+      "name": "Blessed Censer",
+      "type": "relic",
+      "location_id": "highmoor_monastery",
+      "description": "The censer that once held the Order's last flame."
+    },
+    {
+      "id": "ember_shard",
+      "name": "Ember Shard",
+      "type": "mineral",
+      "location_id": "emberpeak",
+      "description": "A fragment of the caldera that never cools."
+    },
+    {
+      "id": "blight_salve",
+      "name": "Blight Salve",
+      "type": "potion",
+      "location_id": "riverwood",
+      "description": "Mara's salve, the only thing that slows the blight."
+    },
+    {
+      "id": "toll_ledger",
+      "name": "Toll Ledger",
+      "type": "document",
+      "location_id": "moonbridge",
+      "description": "Garrick's week of tolls, due at the quarter-day reckoning."
+    },
+    {
+      "id": "waystone_dust",
+      "name": "Waystone Dust",
+      "type": "mineral",
+      "location_id": "frostvale",
+      "description": "Ground waystone, the fuel of the high-mountain lights."
+    },
+    {
+      "id": "reef_chart",
+      "name": "Reef Chart",
+      "type": "document",
+      "location_id": "gullskerry",
+      "description": "Isolde's hand-drawn chart of the skerry reefs."
+    },
+    {
+      "id": "cinder_core",
+      "name": "Cinder Core",
+      "type": "mineral",
+      "location_id": "cinderhold",
+      "description": "The sealed heart of the ember engine's furnace."
+    },
+    {
+      "id": "thornwood_bow",
+      "name": "Thornwood Bow",
+      "type": "gear",
+      "location_id": "thornwild_deep",
+      "description": "A black bow cut from Thornwild heartwood, still strung with vine."
+    }
+  ],
+  "factions": [
+    {
+      "id": "veiled_lantern",
+      "name": "The Veiled Lantern",
+      "hq_location_id": "saltmere",
+      "aliases": ["Veiled Lantern"],
+      "goal": "Control every secret that moves through the Salt Coast."
+    },
+    {
+      "id": "ironvein_guild",
+      "name": "Ironvein Guild",
+      "hq_location_id": "ashforge",
+      "aliases": [],
+      "goal": "Reopen the deep vein, whatever it wakes."
+    },
+    {
+      "id": "order_last_ember",
+      "name": "Order of the Last Ember",
+      "hq_location_id": "highmoor_monastery",
+      "aliases": ["Order"],
+      "goal": "Keep the last flame lit and the old things sealed."
+    },
+    {
+      "id": "grey_watch",
+      "name": "The Grey Watch",
+      "hq_location_id": "frostvale",
+      "aliases": ["Grey Watch"],
+      "goal": "Hold the passes against what wakes in the cold."
+    },
+    {
+      "id": "undertow",
+      "name": "The Undertow",
+      "hq_location_id": "wreckmill",
+      "aliases": ["Undertow"],
+      "goal": "Strip the coast's wrecks before the sea claims them back."
+    }
+  ],
+  "creatures": [
+    {
+      "id": "marsh_hag",
+      "name": "Marsh Hag",
+      "haunts": "mirkwood_marsh",
+      "threat": "medium"
+    },
+    {
+      "id": "bog_lurker",
+      "name": "Bog Lurker",
+      "haunts": "mirkwood_marsh",
+      "threat": "low"
+    },
+    {
+      "id": "ember_wraith",
+      "name": "Ember Wraith",
+      "haunts": "emberpeak",
+      "threat": "high"
+    },
+    {
+      "id": "ashling",
+      "name": "Ashling",
+      "haunts": "emberpeak",
+      "threat": "low"
+    },
+    {
+      "id": "grey_prowler",
+      "name": "Grey Prowler",
+      "haunts": "thornfield",
+      "threat": "low"
+    },
+    {
+      "id": "bramble_sprite",
+      "name": "Bramble Sprite",
+      "haunts": "thornwild_deep",
+      "threat": "low"
+    },
+    {
+      "id": "thornwight",
+      "name": "Thornwight",
+      "haunts": "thornwild_deep",
+      "threat": "medium"
+    },
+    {
+      "id": "frost_wisp",
+      "name": "Frost Wisp",
+      "haunts": "frostvale",
+      "threat": "low"
+    },
+    {
+      "id": "tide_horror",
+      "name": "Tide Horror",
+      "haunts": "wreckmill",
+      "threat": "medium"
+    },
+    {
+      "id": "salt_reaver",
+      "name": "Salt Reaver",
+      "haunts": "gullskerry",
+      "threat": "low"
+    },
+    {
+      "id": "cinder_imp",
+      "name": "Cinder Imp",
+      "haunts": "cinderhold",
+      "threat": "low"
+    },
+    {
+      "id": "cutpurse",
+      "name": "Cutpurse",
+      "haunts": "moonbridge",
+      "threat": "low"
+    }
+  ]
+}

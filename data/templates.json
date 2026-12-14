@@ -1,0 +1,277 @@
+{
+  "templates": [
+    {
+      "id": "fetch_herbs",
+      "archetype": "fetch",
+      "slots": {
+        "giver": { "kind": "npc", "role_any": ["herbalist", "farmwife"] },
+        "item": { "kind": "item", "item_type": "herb" },
+        "location": { "kind": "location_of", "of": "item" },
+        "hostile": { "kind": "creature_at", "of": "location" }
+      },
+      "title": "A Handful of {item}",
+      "goal": "Gather {count} cuttings of {item} from {location} and bring them to {giver}.",
+      "obstacle": "{hostile}s nest among the {item}, and they do not share.",
+      "reward": "{gold} gold pieces and {giver}'s lasting gratitude.",
+      "ranges": { "count": [3, 5], "gold": [15, 40] }
+    },
+    {
+      "id": "fetch_mineral",
+      "archetype": "fetch",
+      "slots": {
+        "giver": { "kind": "npc", "role_any": ["mine foreman", "artificer"] },
+        "item": { "kind": "item", "item_type": "mineral" },
+        "location": { "kind": "location_of", "of": "item" },
+        "hostile": { "kind": "creature_at", "of": "location" }
+      },
+      "title": "A Pouch of {item}",
+      "goal": "Retrieve {count} pieces of {item} from {location} for {giver}.",
+      "obstacle": "{hostile}s swarm {location}, and the good seams are watched.",
+      "reward": "{gold} gold pieces and {giver}'s thanks.",
+      "ranges": { "count": [3, 6], "gold": [20, 50] }
+    },
+    {
+      "id": "deliver_ledger",
+      "archetype": "deliver",
+      "slots": {
+        "giver": { "kind": "npc", "faction_id": "ironvein_guild" },
+        "item": { "kind": "item", "item_type": "document" },
+        "dest": { "kind": "npc", "not_same_as": "giver" },
+        "location": { "kind": "location_of", "of": "dest" }
+      },
+      "title": "The {item} Must Reach {location}",
+      "goal": "Carry the {item} to {dest} at {location} before the week is out.",
+      "obstacle": "Agents of the Veiled Lantern watch every road into {location}.",
+      "reward": "{gold} gold pieces, sealed with {giver}'s mark.",
+      "ranges": { "gold": [20, 60] }
+    },
+    {
+      "id": "deliver_relic",
+      "archetype": "deliver",
+      "slots": {
+        "giver": { "kind": "npc", "faction_id": "order_last_ember" },
+        "item": { "kind": "item", "item_type": "relic" },
+        "dest": { "kind": "npc", "not_same_as": "giver" },
+        "location": { "kind": "location_of", "of": "dest" }
+      },
+      "title": "The {item} Goes to {location}",
+      "goal": "Bring the {item} to {dest} at {location} without drawing attention.",
+      "obstacle": "The Undertow has paid good coin to see that the {item} never arrives.",
+      "reward": "{gold} gold pieces and the blessing of the Order of the Last Ember.",
+      "ranges": { "gold": [25, 70] }
+    },
+    {
+      "id": "deliver_salve",
+      "archetype": "deliver",
+      "slots": {
+        "giver": { "kind": "npc", "role": "herbalist" },
+        "item": { "kind": "item", "item_type": "potion" },
+        "dest": { "kind": "npc", "not_same_as": "giver" },
+        "location": { "kind": "location_of", "of": "dest" }
+      },
+      "title": "Mercy for {location}",
+      "goal": "Bring the {item} to {dest} at {location} before the sickness spreads.",
+      "obstacle": "The roads are thick with marsh fever, and every mile invites delay.",
+      "reward": "{gold} gold pieces and {giver}'s gratitude.",
+      "ranges": { "gold": [15, 40] }
+    },
+    {
+      "id": "deliver_tolls",
+      "archetype": "deliver",
+      "slots": {
+        "giver": { "kind": "npc", "location_id": "moonbridge" },
+        "item": { "kind": "item", "id": "toll_ledger" },
+        "dest": { "kind": "npc", "not_same_as": "giver" },
+        "location": { "kind": "location_of", "of": "dest" }
+      },
+      "title": "Tally the Week at {location}",
+      "goal": "Carry the {item} to {dest} at {location} before the market closes.",
+      "obstacle": "Cutpurses work the crossing, and the {item} is worth a month of tolls.",
+      "reward": "{gold} gold pieces, counted twice.",
+      "ranges": { "gold": [15, 35] }
+    },
+    {
+      "id": "clear_the_haunt",
+      "archetype": "defeat",
+      "slots": {
+        "giver": { "kind": "npc" },
+        "hostile": { "kind": "creature" },
+        "location": { "kind": "haunt_of", "of": "hostile" }
+      },
+      "title": "No Peace at {location}",
+      "goal": "Slay {count} {hostile}s haunting {location} and report back to {giver}.",
+      "obstacle": "The {hostile}s grow bolder after dark, and travellers have already gone missing.",
+      "reward": "{gold} gold pieces and free passage through {location}.",
+      "ranges": { "count": [2, 4], "gold": [25, 55] }
+    },
+    {
+      "id": "night_watch",
+      "archetype": "defeat",
+      "slots": {
+        "giver": { "kind": "npc" },
+        "hostile": { "kind": "creature", "threat_any": ["medium", "high"] },
+        "location": { "kind": "haunt_of", "of": "hostile" }
+      },
+      "title": "A Night Watch at {location}",
+      "goal": "Keep watch over {location} through the night and drive off {count} {hostile}s.",
+      "obstacle": "The {hostile}s are cunning, and the watch fires keep guttering out.",
+      "reward": "{gold} gold pieces and a warm bed at dawn.",
+      "ranges": { "count": [2, 3], "gold": [30, 60] }
+    },
+    {
+      "id": "beast_bounty",
+      "archetype": "defeat",
+      "slots": {
+        "giver": { "kind": "npc", "role_any": ["harbormaster", "wreck-captain"] },
+        "hostile": { "kind": "creature", "threat": "low" },
+        "location": { "kind": "haunt_of", "of": "hostile" }
+      },
+      "title": "Bounty on the {hostile}",
+      "goal": "Track down the {count} {hostile}s of {location} and collect the bounty from {giver}.",
+      "obstacle": "The {hostile}s strike from cover and vanish before the guard arrives.",
+      "reward": "{gold} gold pieces, paid on proof.",
+      "ranges": { "count": [3, 5], "gold": [20, 45] }
+    },
+    {
+      "id": "defend_the_fields",
+      "archetype": "defeat",
+      "slots": {
+        "giver": { "kind": "npc", "location_id": "thornfield" },
+        "location": { "kind": "location_of", "of": "giver" },
+        "hostile": { "kind": "creature_at", "of": "location" }
+      },
+      "title": "The Fields of {location}",
+      "goal": "Drive the {hostile}s from {location} and keep the harvest safe for {giver}.",
+      "obstacle": "The {hostile}s come at dusk, and the fences alone will not hold them.",
+      "reward": "{gold} gold pieces and a share of the harvest.",
+      "ranges": { "gold": [20, 40] }
+    },
+    {
+      "id": "escort_caravan",
+      "archetype": "escort",
+      "slots": {
+        "giver": { "kind": "npc" },
+        "dest": { "kind": "location", "with_creature": true },
+        "hostile": { "kind": "creature_at", "of": "dest" }
+      },
+      "title": "Safe Passage to {dest}",
+      "goal": "Escort {giver}'s caravan to {dest} and see it arrive unmolested.",
+      "obstacle": "{hostile}s have been sighted on the approach, and the road is long.",
+      "reward": "{gold} gold pieces on arrival at {dest}.",
+      "ranges": { "gold": [25, 65] }
+    },
+    {
+      "id": "escort_guild_shipment",
+      "archetype": "escort",
+      "slots": {
+        "giver": { "kind": "npc", "faction_id": "ironvein_guild" },
+        "dest": { "kind": "location", "with_creature": true },
+        "hostile": { "kind": "creature_at", "of": "dest" }
+      },
+      "title": "Guild Steel for {dest}",
+      "goal": "Guard {giver}'s shipment to {dest} and answer to the guild if it is lost.",
+      "obstacle": "{hostile}s stalk the last mile, and deserters have been seen too.",
+      "reward": "{gold} gold pieces and the guild's regard.",
+      "ranges": { "gold": [30, 70] }
+    },
+    {
+      "id": "find_relic",
+      "archetype": "investigate",
+      "slots": {
+        "giver": { "kind": "npc", "faction_id": "order_last_ember" },
+        "item": { "kind": "item", "item_type": "relic" },
+        "location": { "kind": "location_of", "of": "item" }
+      },
+      "title": "The Trail of the {item}",
+      "goal": "Search {location} for the {item} and return it to {giver}.",
+      "obstacle": "The trail is cold, and others seek the {item} for themselves.",
+      "reward": "{gold} gold pieces and the blessing of the Order of the Last Ember.",
+      "ranges": { "gold": [30, 70] }
+    },
+    {
+      "id": "find_document",
+      "archetype": "investigate",
+      "slots": {
+        "giver": { "kind": "npc", "role_any": ["librarian", "market master"] },
+        "item": { "kind": "item", "item_type": "document" },
+        "location": { "kind": "location_of", "of": "item" }
+      },
+      "title": "The Missing {item}",
+      "goal": "Track down the {item} somewhere in {location} and return it to {giver}.",
+      "obstacle": "The pages are scattered, and not everyone wants them found.",
+      "reward": "{gold} gold pieces and {giver}'s discretion.",
+      "ranges": { "gold": [20, 55] }
+    },
+    {
+      "id": "investigate_faction",
+      "archetype": "investigate",
+      "slots": {
+        "giver": { "kind": "npc" },
+        "faction": { "kind": "faction" },
+        "location": { "kind": "hq_of", "of": "faction" }
+      },
+      "title": "Who Moves Through {location}?",
+      "goal": "Watch the comings and goings at {location} and learn what {faction} truly wants.",
+      "obstacle": "{faction} covers its tracks, and questions make people nervous.",
+      "reward": "{gold} gold pieces for a name and a reason.",
+      "ranges": { "gold": [25, 60] }
+    },
+    {
+      "id": "strange_lights",
+      "archetype": "investigate",
+      "slots": {
+        "giver": { "kind": "npc", "role_any": ["ferryman", "wreck-captain", "harbormaster", "way-warden"] },
+        "hostile": { "kind": "creature", "threat": "medium" },
+        "location": { "kind": "haunt_of", "of": "hostile" }
+      },
+      "title": "Lights Over {location}",
+      "goal": "Watch through the night at {location} and find the source of the lights for {giver}.",
+      "obstacle": "{hostile}s gather where the lights burn brightest, and no one dares to watch after dusk.",
+      "reward": "{gold} gold pieces and {giver}'s thanks.",
+      "ranges": { "gold": [20, 50] }
+    },
+    {
+      "id": "mystery_theft",
+      "archetype": "mystery",
+      "slots": {
+        "giver": { "kind": "npc" },
+        "item": { "kind": "item" },
+        "location": { "kind": "location_of", "of": "item" },
+        "hostile": { "kind": "creature_at", "of": "location" }
+      },
+      "title": "The Missing {item}",
+      "goal": "Find out who has been stealing the {item} from {location} and report to {giver}.",
+      "obstacle": "{hostile}s lurk nearby, and the locals are too frightened to speak.",
+      "reward": "{gold} gold pieces and {giver}'s trust.",
+      "ranges": { "gold": [15, 45] }
+    },
+    {
+      "id": "missing_shipment",
+      "archetype": "mystery",
+      "slots": {
+        "giver": { "kind": "npc", "role_any": ["market master", "mine foreman", "artificer"] },
+        "item": { "kind": "item" },
+        "location": { "kind": "location_of", "of": "item" }
+      },
+      "title": "The Lost Shipment of {item}",
+      "goal": "Discover what happened to a shipment of {item} bound from {location} and report to {giver}.",
+      "obstacle": "No driver will admit to the run, and the manifests do not add up.",
+      "reward": "{gold} gold pieces and {giver}'s confidence.",
+      "ranges": { "gold": [25, 55] }
+    },
+    {
+      "id": "ghost_light",
+      "archetype": "mystery",
+      "slots": {
+        "giver": { "kind": "npc" },
+        "location": { "kind": "location", "with_creature": true },
+        "hostile": { "kind": "creature_at", "of": "location" }
+      },
+      "title": "The Pale Light of {location}",
+      "goal": "Spend a night at {location}, learn what casts the pale light, and report to {giver}.",
+      "obstacle": "{hostile}s are drawn to it, and those who watch too long go missing.",
+      "reward": "{gold} gold pieces and the answer {giver} dreads.",
+      "ranges": { "gold": [20, 50] }
+    }
+  ]
+}
