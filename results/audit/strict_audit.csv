@@ -1,0 +1,101 @@
+condition,index,attempts,title,validator_valid,strict_valid,hallucinated,wrong_type,relational,spliced_or_novel_wording
+B,0,1,The Missing Monastery of Gullskerry,True,False,Monastery of Gullskerry (as item),,Bog Lurker does not haunt Gullskerry,yes
+B,1,1,The Missing Prowler's Call,False,False,Prowler's Call (as item),,,yes
+B,2,1,No Peace at Moonbridge,False,False,Moonwight (as hostile),,,no
+B,3,1,The Missing Monolith,False,False,Monolith (as item),,,yes
+B,4,1,The Missing Toll Ledger,True,False,,,Toll Ledger is not at Mirkwood Marsh (it is at Moonbridge),yes
+B,5,1,The Pale Light of Mirkwood Marsh,True,False,,,Tide Horror does not haunt Mirkwood Marsh,yes
+B,6,1,The Missing Guild Salve,True,False,Guild Salve (as item),,,no
+B,7,1,The Missing Thornfield,True,False,,"Thornfield is a location, used as item",,yes
+B,8,1,Safe Passage to Gullskerry,True,True,,,,yes
+B,9,1,Safe Passage to Frostvale,True,True,,,,no
+B,10,1,The Missing Thornwood Bow,True,True,,,,no
+B,11,1,The Toll Ledger Must Reach Riverwood,True,False,,,Captain Rosalind Vane has wrong faction_id for deliver_ledger; Tide Horror does not haunt Riverwood,yes
+B,12,1,Safe Passage to Mirkwood Marsh,True,True,,,,yes
+B,13,1,The Lost Shipment of Ember Shard,True,False,,,Ember Shard is not at Mirkwood Marsh (it is at Emberpeak),yes
+B,14,1,No Peace at Thornwild Deep,True,True,,,,no
+B,15,1,The Missing Thornwild Deep,True,False,,"Thornwild Deep is a location, used as item",,yes
+B,16,1,No Peace at Thornfield,True,False,,,Thornwight does not haunt Thornfield,no
+B,17,1,Safe Passage to Frostvale,True,True,,,,yes
+B,18,1,The Missing Frostroot,True,True,,,,yes
+B,19,1,Who Moves Through Saltmere?,True,False,,"Dorn Blackvein is a npc, used as faction",,yes
+B,20,1,The Lost Bow of Amethystvale,False,False,Bow of Amethystvale (title); Bow (as item); Amethystvale (as location),,,yes
+B,21,1,Safe Passage to Frostvale,True,True,,,,no
+B,22,1,Safe Passage to Frostvale,True,True,,,,yes
+B,23,1,The Missing Toll Ledger,True,False,,,Toll Ledger is not at Mirkwood Marsh (it is at Moonbridge),yes
+B,24,1,No Peace at Frostvale,True,True,,,,yes
+B,25,1,The Pale Light of Emberpeak,True,True,,,,yes
+B,26,1,The Lost Salt Censer,False,False,Salt Censer (title); Lost Salt Censer (as item); Elenya (as location),,,yes
+B,27,1,No Peace at Thornwild Deep,True,True,,,,no
+B,28,1,The Pale Light of Frostvale,True,True,,,,yes
+B,29,1,Safe Passage to Mirkwood Marsh,True,True,,,,yes
+B,30,1,The Missing Ember Shard,True,False,,,Ember Shard is not at Mirkwood Marsh (it is at Emberpeak),yes
+B,31,1,The Pale Light of Emberpeak,True,False,,,Cutpurse does not haunt Emberpeak,yes
+B,32,1,The Pale Light of Moonbridge,True,False,,'The pale light' (a non-entity phrase) used as faction,,yes
+B,33,1,The Pale Light of Emberpeak,True,False,,,Cutpurse does not haunt Emberpeak,yes
+B,34,1,No Peace at Emberpeak,True,False,,,Bramble Sprite does not haunt Emberpeak,no
+B,35,1,No Peace at Thornwild Deep,True,True,,,,no
+B,36,1,No Peace at Emberpeak,True,True,,,,no
+B,37,1,The Lost Temple of Mirkwood Marsh,True,False,Temple of Mirkwood Marsh (title); Undertow Dust (as item),,Brother Callum (way-warden) not a valid giver for missing_shipment,yes
+B,38,1,Safe Passage to Frostvale,True,True,,,,yes
+B,39,1,A Night Watch at Thornwild Deep,True,True,,,,yes
+B,40,1,The Missing Thornwood Bow,True,True,,,,no
+B,41,1,The Missing Frostroot,True,False,,"The Frostroot is a item, used as faction",Frostroot is not at Frostvale (it is at Mirkwood Marsh),yes
+B,42,1,The Pale Light of Emberpeak,True,True,,,,yes
+B,43,1,Safe Passage to Frostvale,True,True,,,,yes
+B,44,1,The Missing Ember Shard,True,False,,,Ember Shard is not at Mirkwood Marsh (it is at Emberpeak),yes
+B,45,1,The Missing Ember Shard,False,False,Ember Shipment Must Reach Emberpeak (obstacle),,,yes
+B,46,1,The Reef Chart Must Reach Frostvale,True,False,,,Tide Horror does not haunt Frostvale,yes
+B,47,1,Who Moves Through Mirkwood Marsh?,True,True,,,,yes
+B,48,1,The Missing Ember Shard,True,False,,,Ember Shard is not at Moonbridge (it is at Emberpeak),yes
+B,49,1,The Missing Frost Core,True,False,Frost Core (as item),,,yes
+C,0,1,The Missing Monastery of Gullskerry,True,False,Monastery of Gullskerry (as item),,Bog Lurker does not haunt Gullskerry,yes
+C,1,2,The Toll Ledger Must Reach Riverwood,True,False,,,Isolde Fairwind has wrong faction_id for deliver_ledger; Isolde Fairwind is not at Riverwood (it is at Gullskerry); dest same as giver,yes
+C,2,3,No Peace at Thornwild Deep,True,True,,,,no
+C,3,2,The Missing Frostroot,True,False,,"The Frostroot is a item, used as faction",Frostroot is not at Frostvale (it is at Mirkwood Marsh),yes
+C,4,1,The Missing Toll Ledger,True,False,,,Toll Ledger is not at Mirkwood Marsh (it is at Moonbridge),yes
+C,5,1,The Pale Light of Mirkwood Marsh,True,False,,,Tide Horror does not haunt Mirkwood Marsh,yes
+C,6,1,The Missing Guild Salve,True,False,Guild Salve (as item),,,no
+C,7,1,The Missing Thornfield,True,False,,"Thornfield is a location, used as item",,yes
+C,8,1,Safe Passage to Gullskerry,True,True,,,,yes
+C,9,1,Safe Passage to Frostvale,True,True,,,,no
+C,10,1,The Missing Thornwood Bow,True,True,,,,no
+C,11,1,The Toll Ledger Must Reach Riverwood,True,False,,,Captain Rosalind Vane has wrong faction_id for deliver_ledger; Tide Horror does not haunt Riverwood,yes
+C,12,1,Safe Passage to Mirkwood Marsh,True,True,,,,yes
+C,13,1,The Lost Shipment of Ember Shard,True,False,,,Ember Shard is not at Mirkwood Marsh (it is at Emberpeak),yes
+C,14,1,No Peace at Thornwild Deep,True,True,,,,no
+C,15,1,The Missing Thornwild Deep,True,False,,"Thornwild Deep is a location, used as item",,yes
+C,16,1,No Peace at Thornfield,True,False,,,Thornwight does not haunt Thornfield,no
+C,17,1,Safe Passage to Frostvale,True,True,,,,yes
+C,18,1,The Missing Frostroot,True,True,,,,yes
+C,19,1,Who Moves Through Saltmere?,True,False,,"Dorn Blackvein is a npc, used as faction",,yes
+C,20,2,A Night Watch at Emberpeak,True,False,,,Bog Lurker does not haunt Emberpeak,yes
+C,21,1,Safe Passage to Frostvale,True,True,,,,no
+C,22,1,Safe Passage to Frostvale,True,True,,,,yes
+C,23,1,The Missing Toll Ledger,True,False,,,Toll Ledger is not at Mirkwood Marsh (it is at Moonbridge),yes
+C,24,1,No Peace at Frostvale,True,True,,,,yes
+C,25,1,The Pale Light of Emberpeak,True,True,,,,yes
+C,26,2,Safe Passage to Thornwild Deep,True,False,,,Cutpurse does not haunt Thornwild Deep,yes
+C,27,1,No Peace at Thornwild Deep,True,True,,,,no
+C,28,1,The Pale Light of Frostvale,True,True,,,,yes
+C,29,1,Safe Passage to Mirkwood Marsh,True,True,,,,yes
+C,30,1,The Missing Ember Shard,True,False,,,Ember Shard is not at Mirkwood Marsh (it is at Emberpeak),yes
+C,31,1,The Pale Light of Emberpeak,True,False,,,Cutpurse does not haunt Emberpeak,yes
+C,32,1,The Pale Light of Moonbridge,True,False,,'The pale light' (a non-entity phrase) used as faction,,yes
+C,33,1,The Pale Light of Emberpeak,True,False,,,Cutpurse does not haunt Emberpeak,yes
+C,34,1,No Peace at Emberpeak,True,False,,,Bramble Sprite does not haunt Emberpeak,no
+C,35,1,No Peace at Thornwild Deep,True,True,,,,no
+C,36,1,No Peace at Emberpeak,True,True,,,,no
+C,37,1,The Lost Temple of Mirkwood Marsh,True,False,Temple of Mirkwood Marsh (title); Undertow Dust (as item),,Brother Callum (way-warden) not a valid giver for missing_shipment,yes
+C,38,1,Safe Passage to Frostvale,True,True,,,,yes
+C,39,1,A Night Watch at Thornwild Deep,True,True,,,,yes
+C,40,1,The Missing Thornwood Bow,True,True,,,,no
+C,41,1,The Missing Frostroot,True,False,,"The Frostroot is a item, used as faction",Frostroot is not at Frostvale (it is at Mirkwood Marsh),yes
+C,42,1,The Pale Light of Emberpeak,True,True,,,,yes
+C,43,1,Safe Passage to Frostvale,True,True,,,,yes
+C,44,1,The Missing Ember Shard,True,False,,,Ember Shard is not at Mirkwood Marsh (it is at Emberpeak),yes
+C,45,2,The Reef Chart Must Reach Mirkwood Marsh,True,False,,,Brother Callum has wrong faction_id for deliver_ledger,yes
+C,46,1,The Reef Chart Must Reach Frostvale,True,False,,,Tide Horror does not haunt Frostvale,yes
+C,47,1,Who Moves Through Mirkwood Marsh?,True,True,,,,yes
+C,48,1,The Missing Ember Shard,True,False,,,Ember Shard is not at Moonbridge (it is at Emberpeak),yes
+C,49,1,The Missing Frost Core,True,False,Frost Core (as item),,,yes
