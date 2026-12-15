@@ -41,7 +41,7 @@ _FIELD_PATTERNS = {
 
 def quest_to_text(quest: dict) -> str:
     """Render a five-field quest into the canonical training format."""
-    body = "\n".join(f"{field.capitalize()}: {quest[field]}" for field in QUEST_FIELDS)
+    body = "\n".join(f"{field.capitalize()}: {quest.get(field, '')}" for field in QUEST_FIELDS)
     return f"### QUEST ###\n{body}\n### END ###"
 
 
