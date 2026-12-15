@@ -1,0 +1,4 @@
+Condition,N,Structural,Entity valid,Retry cost,Near-dup rate,8-gram overlap
+A,50,0.0000,0.0000,1.0000,0.0000,0.0000
+B,50,1.0000,0.8800,1.0000,0.7000,0.6260
+C,50,1.0000,1.0000,1.1400,0.7200,0.6523
